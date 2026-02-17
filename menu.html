@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Starbucks</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo.png" alt="Starbucks Logo" class="navbar-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="product.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="text-center text-white mb-5 position-relative" style="margin-top: 76px;">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1600&h=400&q=80"
+            class="w-100" style="height: 350px; object-fit: cover; filter: brightness(0.6);" alt="Coffee Beans">
+        <div class="position-absolute top-50 start-50 translate-middle w-100">
+            <h1 class="display-3 fw-bold">Our Menu</h1>
+            <p class="lead mb-0">Handcrafted for you. Sip, savor, and enjoy.</p>
+        </div>
+    </header>
+
+    <section class="container section-padding pt-0">
+
+        <!-- Hot Coffee -->
+        <div class="section-header text-start mb-5">
+            <h3 id="hot-coffee" class="border-bottom pb-2 d-inline-block">Hot Coffee</h3>
+        </div>
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card-hover-effect">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=800&q=80"
+                            class="card-img-top" alt="Espresso">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Espresso</h5>
+                        <p class="card-text">Rich, full-bodied espresso with a thick layer of crema.</p>
+                        <div class="card-footer-custom">
+                            <span class="price-tag">₹250</span>
+                            <button class="btn btn-outline-primary btn-sm rounded-pill check-availability-btn">Check
+                                Availability</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-hover-effect">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=80"
+                            class="card-img-top" alt="Cappuccino">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Cappuccino</h5>
+                        <p class="card-text">Rich espresso with thick, velvety milk foam.</p>
+                        <div class="card-footer-custom">
+                            <span class="price-tag">₹350</span>
+                            <button class="btn btn-outline-primary btn-sm rounded-pill check-availability-btn">Check
+                                Availability</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-hover-effect">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=800&q=80"
+                            class="card-img-top" alt="Latte">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Caffe Latte</h5>
+                        <p class="card-text">Espresso in steamed milk, lightly topped with foam.</p>
+                        <div class="card-footer-custom">
+                            <span class="price-tag">₹375</span>
+                            <button class="btn btn-outline-primary btn-sm rounded-pill check-availability-btn">Check
+                                Availability</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-hover-effect">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1610632380989-680fe40816c6?auto=format&fit=crop&w=800&q=80"
+                            class="card-img-top" alt="Mocha">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Caffe Mocha</h5>
+                        <p class="card-text">Espresso with bittersweet mocha sauce and steamed milk.</p>
+                        <div class="card-footer-custom">
+                            <span class="price-tag">₹395</span>
+                            <button class="btn btn-outline-primary btn-sm rounded-pill check-availability-btn">Check
+                                Availability</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-hover-effect">
+                    <div class="card-img-wrapper">
+                        <img src="https://static.vecteezy.com/system/resources/previews/040/570/264/large_2x/bangkok-thailand-february-29-2024-starbuck-coffee-iced-americano-coffee-beverage-free-photo.jpg"
+                            class="card-img-top" alt="Americano">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Caffe Americano</h5>
+                        <p class="card-text">Espresso shots topped with hot water for a bold finish.</p>
+                        <div class="card-footer-custom">
+                            <span class="price-tag">₹300</span>
+                            <button class="btn btn-outline-primary btn-sm rounded-pill check-availability-btn">Check
+                                Availability</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-hover-effect">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=800&q=80"
+                            class="card-img-top" alt="Macchiato">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Caramel Macchiato</h5>
+                        <p class="card-text">Freshly steamed milk with vanilla marked with espresso.</p>
+                        <div class="card-footer-custom">
+                            <span class="price-tag">₹400</span>
+                            <button class="btn btn-outline-primary btn-sm rounded-pill check-availability-btn">Check
+                                Availability</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cold Coffee -->
+        <div class="section-header text-start mb-5">
+            <h3 id="cold-coffee" class="border-bottom pb-2 d-inline-block">Cold Coffee</h3>
+        </div>
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card-hover-effect">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=80"
+                            class="card-img-top" alt="Iced Coffee">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Iced Coffee</h5>
+                        <p class="card-text">Freshly brewed coffee served chilled over ice.</p>
+                        <div class="card-footer-custom">
+                            <span class="price-tag">₹315</span>
+                            <button class="btn btn-outline-primary btn-sm rounded-pill check-availability-btn">Check
+                                Availability</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-hover-effect">
+                    <div class="card-img-wrapper">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJijF8fWpck1szshMh9L5y8hY9Yw-1hVScQA&s "
+                            class="card-img-top" alt="Frappuccino">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Caramel Frappuccino</h5>
+                        <p class="card-text">Coffee blended with caramel syrup, milk, and ice.</p>
+                        <div class="card-footer-custom">
+                            <span class="price-tag">₹425</span>
+                            <button class="btn btn-outline-primary btn-sm rounded-pill check-availability-btn">Check
+                                Availability</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-hover-effect">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80"
+                            class="card-img-top" alt="Cold Brew">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Cold Brew</h5>
+                        <p class="card-text">Slow-steeped for 20 hours for a super smooth taste.</p>
+                        <div class="card-footer-custom">
+                            <span class="price-tag">₹350</span>
+                            <button class="btn btn-outline-primary btn-sm rounded-pill check-availability-btn">Check
+                                Availability</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Snacks -->
+        <div class="section-header text-start mb-5">
+            <h3 id="snacks" class="border-bottom pb-2 d-inline-block">Bakery & Snacks</h3>
+        </div>
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card-hover-effect">
+                    <div class="card-img-wrapper">
+                        <img src="https://www.creationsbykara.com/wp-content/uploads/2026/02/starbucks-chocolate-chip-cookies-recipe-29-2.jpg"
+                            class="card-img-top" alt="Cookie">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Chocolate Chip Cookie</h5>
+                        <p class="card-text">Golden brown cookie with semi-sweet chocolate chunks.</p>
+                        <div class="card-footer-custom">
+                            <span class="price-tag">₹225</span>
+                            <button class="btn btn-outline-primary btn-sm rounded-pill check-availability-btn">Check
+                                Availability</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-hover-effect">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80"
+                            class="card-img-top" alt="Croissant">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Butter Croissant</h5>
+                        <p class="card-text">Flaky and buttery, perfect with your morning coffee.</p>
+                        <div class="card-footer-custom">
+                            <span class="price-tag">₹250</span>
+                            <button class="btn btn-outline-primary btn-sm rounded-pill check-availability-btn">Check
+                                Availability</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-hover-effect">
+                    <div class="card-img-wrapper">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaIuGWgTHonD-rAGvcM-Opfbk95w5S8_XZ6w&s"
+                            class="card-img-top" alt="Muffin">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Blueberry Muffin</h5>
+                        <p class="card-text">Soft muffin bursting with fresh blueberries.</p>
+                        <div class="card-footer-custom">
+                            <span class="price-tag">₹275</span>
+                            <button class="btn btn-outline-primary btn-sm rounded-pill check-availability-btn">Check
+                                Availability</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row gy-5">
+                <div class="col-lg-4 col-md-6">
+                    <a href="index.html" class="footer-logo">STARBUCKS</a>
+                    <p>Inspiring and nurturing the human spirit – one person, one cup and one neighborhood at a time.
+                    </p>
+                    <div class="social-icons mt-4">
+                        <!-- Socials removed -->
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 footer-links">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 footer-links">
+                    <h5>Products</h5>
+                    <ul>
+                        <li><a href="product.html">Coffee Beans</a></li>
+                        <li><a href="product.html">Merchandise</a></li>
+                        <li><a href="menu.html">Cold Brews</a></li>
+                        <li><a href="menu.html">Teavana</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6 footer-links">
+                    <h5>Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li class="d-flex mb-2"><i class="fas fa-map-marker-alt mt-1 me-2"></i> 123 Coffee Street,
+                            Seattle, WA 98101</li>
+                        <li class="d-flex mb-2"><i class="fas fa-phone mt-1 me-2"></i> 123456789</li>
+                        <li class="d-flex mb-2"><i class="fas fa-envelope mt-1 me-2"></i> info@lpustarbucks.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright-text text-center">
+                <p class="mb-0">&copy; 2026 Starbucks Coffee Company. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Availability Info Modal -->
+    <div class="modal fade" id="availabilityModal" tabindex="-1" aria-labelledby="availabilityModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg rounded-4">
+                <div class="modal-header border-0 bg-primary text-white rounded-top-4">
+                    <div class="d-flex align-items-center">
+                        <i class="fas fa-store fa-lg me-2"></i>
+                        <h5 class="modal-title fw-bold" id="availabilityModalLabel">Plan Your Visit!</h5>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4 text-center">
+                    <p class="lead mb-3">Checking availability is easy!</p>
+                    <p class="text-muted">Before you visit our store, please browse our menu and click <span
+                            class="badge bg-primary rounded-pill">Check Availability</span> on your favorite items to
+                        ensure they are in stock.</p>
+                    <p class="mb-0 fw-bold text-primary">We look forward to serving you!</p>
+                </div>
+                <div class="modal-footer border-0 justify-content-center pb-4">
+                    <button type="button" class="btn btn-outline-primary rounded-pill px-4" data-bs-dismiss="modal">Got
+                        it, thanks!</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
